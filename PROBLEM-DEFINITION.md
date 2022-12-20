@@ -1,4 +1,4 @@
-__1.problem definiton
+1.problem definiton
 ------
 NEED STATEMENT
 --------
@@ -124,4 +124,4 @@ td
 </html>
 
 Problem definiton version:-
-
+Design is a automatic seed sowing machine,which should be capable of seed and it should be portable,user friendly  and should be light as possible.The budget should not exceed Rs5000.
