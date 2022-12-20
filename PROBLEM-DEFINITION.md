@@ -110,12 +110,12 @@ td
 1 | what kind of machine   are you looking for your agriculture | I am looking for seed   sowing machine |   | yes |  
 2 | Are you looking for   automatic or  manual machine | I look for an   automatic working machine | yes |   |  
 3 | what is your budget? | I want it to cost   approximately ₹5000 |   |   | yes
-4 | what is the capacity   you want your machine to hold | I want it to hold   minimum 2 kgs |   |   | yes
-5 | how many hours you   want your machine to work ? | I want it to work   approximately 5 hours |   |   | yes
+4 | what is the capacity   you want your machine to hold | I want it to hold   minimum 1 kgs |   |   | yes
+5 | How many hours you   want your machine to work ? | I want it to work   approximately 5 hours |   |   | yes
 6 | Do you want a   separate fertilizer container fixed to your machine | yes I am looking for a separate   fertilizer container | yes |   |  
-7 | do we want you   machine to be controlled through a app | yes i do |   | yes |  
-8 | do you  need any indication if your seeds are over   from the storage | yes i do need an indication |   | yes |  
-9 | do you need any   weighing machine to weigh your seeds | yes i do need a   weighing machine | yes |   |  
+7 | Do we want your   machine to be controlled through a app | yes i do |   | yes |  
+8 | Do you  need any indication if your seeds are over   from the storage | yes i do need an indication |   | yes |  
+9 | Do you need any   weighing machine to weigh your seeds | yes i do need a   weighing machine | yes |   |  
 
 
 
