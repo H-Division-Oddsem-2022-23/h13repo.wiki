@@ -10,3 +10,10 @@
 |08|Do you want a separate fertilizes container fixed to your machine? |Yes, I need a seperate fertilizes|Objective|
 |09|What should be the size of machine?|H=15cm and D=30cm|Constraint|
 |10|should the machine depence the final product automatically or manually|Automatically|Function|
+
+Table 2: objective identified
+|Si no|Observation|Requirements|
+|-----|-----------|------------|
+|01|Weight of machine|It should be easy|
+|02|Cost| The built within my budget|
+|03|Material|Friendly|
