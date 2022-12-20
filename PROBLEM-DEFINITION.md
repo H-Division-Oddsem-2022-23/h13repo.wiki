@@ -2,9 +2,7 @@ __1.problem definiton
 ------
 NEED STATEMENT
 --------
-_**`_the farmer is in need of a automative seed sowing machine for his plantation of crops. this machine helps the farmers in speedy manner of completion of work. it can run upto couple hours  without malfunctioning _
-_***_
-_`**__
+A farmer needs a automatic seed sowing machine to sow his seeds in a speedy manner and save his time.this machine can work for couple of hours without malfunctioning.it has the access to mobile through an app and can be controlled through mobile anytime and anywhere
 
 
 
