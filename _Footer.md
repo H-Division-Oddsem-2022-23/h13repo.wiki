@@ -21,10 +21,16 @@ Table 2: objective identified
 
 Table 3: Objects
 1] Machine should be automatic
+
 2]Machine made of friendly
+
 3]Machine seperate fertilizer
 
+
 Table 4: Constraints
+
 1]Budget of machine is 5000
+
 2]Capacity storage 2kg
+
 3]It should be light weight
