@@ -116,7 +116,7 @@ td
 7 | Do we want your   machine to be controlled through a app | yes i do |   | yes |  
 8 | Do you  need any indication if your seeds are over   from the storage | yes i do need an indication |   | yes |  
 9 | Do you need any   weighing machine to weigh your seeds | yes i do need a   weighing machine | yes |   |  
-
+10|Should the machine be fixed or portable |The machine should be portable | yes  |   
 
 
 </body>
