@@ -117,7 +117,7 @@ td
 8 | Do you  need any indication if your seeds are over   from the storage | yes i do need an indication |   | yes |  
 9 | Do you need any   weighing machine to weigh your seeds | yes i do need a   weighing machine | yes |   |  
 10|Should the machine be fixed or portable |The machine should be portable | yes  |   
-
+11|How much should the machine weigh?|The machine should be light as possible |  |   |yes|
 
 </body>
 
