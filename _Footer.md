@@ -1,3 +1,4 @@
+**neha Soudagar**
 |si.no|Question|Answer|Objective/constraint/Function|
 |-----|--------|------|-----------------------------|
 |01|What kind of machine prefering your agriculture? |Seed sowing machine|Function|
@@ -17,3 +18,13 @@ Table 2: objective identified
 |01|Weight of machine|It should be easy|
 |02|Cost| The built within my budget|
 |03|Material|Friendly|
+
+Table 3: Objects
+1] Machine should be automatic
+2]Machine made of friendly
+3]Machine seperate fertilizer
+
+Table 4: Constraints
+1]Budget of machine is 5000
+2]Capacity storage 2kg
+3]It should be light weight
