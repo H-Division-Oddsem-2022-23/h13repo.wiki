@@ -1,7 +1,7 @@
 **neha Soudagar**
 |si.no|Question|Answer|Objective/constraint/Function|
 |-----|--------|------|-----------------------------|
-|01|What kind of machine prefering your agriculture? |Seed sowing machine|Function|
+|01|What kind of machine prefering your agriculture? |Seed sowing machine|Objective|
 |2|What is the budget of machine? |Approximately 5000|Constraints|
 |03|What capacity can be machine hold? |It can hold minimum 1kg|Constraints|
 |04|How many hours you want your machine to work? |Approximately 5 hours|Constraints|
