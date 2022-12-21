@@ -3,7 +3,7 @@
 |-----|--------|------|-----------------------------|
 |01|What kind of machine prefering your agriculture? |Seed sowing machine|Function|
 |2|What is the budget of machine? |Approximately 5000|Constraints|
-|03|What capacity can be machine hold? |It can hold minimum 2kg|Constraints|
+|03|What capacity can be machine hold? |It can hold minimum 1kg|Constraints|
 |04|How many hours you want your machine to work? |Approximately 5 hours|Constraints|
 |05|Do a machine controlled by a app? |Yes|Function|
 |06|What kind of machine do you want? |Automatically|Objective|
