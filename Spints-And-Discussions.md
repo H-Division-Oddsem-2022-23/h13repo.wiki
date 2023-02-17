@@ -470,7 +470,7 @@ table.MsoTableGrid
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
 	mso-ansi-language:EN-IN;}
-</style>
+
 <![endif]-->
 </head>
 
