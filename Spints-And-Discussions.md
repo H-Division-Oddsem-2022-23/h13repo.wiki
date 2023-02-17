@@ -34,7 +34,7 @@ GitHub page 13: Sprint and Discussions
 
 6. Sprint 4
 	- Scrum / Work carried out:Final Assembly And Testing
-	- Scrum Master:Krishna Pai 
+	- Scrum Master:Krishna Patil
 	- Photo:
 ![WhatsApp Image 2023-02-16 at 4 01 53 PM](https://user-images.githubusercontent.com/120721836/219699252-1463fe89-274f-4d9f-991e-871da31c7d19.jpeg)
 
