@@ -36,7 +36,8 @@ GitHub page 13: Sprint and Discussions
 	- Scrum / Work carried out:Final Assembly And Testing
 	- Scrum Master:Krishna Patil
 	- Photo:
-![WhatsApp Image 2023-02-16 at 4 01 53 PM](https://user-images.githubusercontent.com/120721836/219699252-1463fe89-274f-4d9f-991e-871da31c7d19.jpeg)
+![IMG-20230216-WA0014](https://user-images.githubusercontent.com/120156450/219706770-051dce3a-9f6e-4402-926c-dfcb85976f45.jpg)
+
 
 	- Modules utilised during scrum:
 
