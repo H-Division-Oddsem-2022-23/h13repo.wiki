@@ -1,7 +1,8 @@
 GitHub page 13: Sprint and Discussions 
 
 
-1. Need statement
+1. Need statement:
+                   A farmer needs a automatic seed sowing machine to save his time.
 
 2. Problem Definition
 
